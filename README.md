@@ -19,7 +19,6 @@ I build practical software across the web and cloud—from polished portfolio ex
 - 🌐 Focused on modern web experiences and useful developer tools
 - ☁️ Interested in cloud cost visibility and AWS infrastructure
 - 🤖 Experienced with Python automation and Telegram integrations
-- 🔧 Comfortable shipping with JavaScript, TypeScript, Docker, and Linux
 
 ## Featured Public Projects
 
@@ -33,7 +32,7 @@ I build practical software across the web and cloud—from polished portfolio ex
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,linux,docker,git,aws&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,linux,docker,git,aws&theme=dark" alt="Tech stack" />
 </p>
 
 ## Connect
