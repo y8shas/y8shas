@@ -1,50 +1,51 @@
-# Hi, I’m Yash 👋
+# Hi, I'm Yashh 🧃
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=Python+Developer%3B+Telegram+Bot+Builder%3B+Automation+Engineer" alt="Typing banner" />
+
+**Building useful tools for the web, cloud, and automation.**
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=Developer+and+Automation+Builder;Web+and+Cloud+Tools;Python+and+JavaScript+Projects)](https://git.io/typing-svg)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-y8shas.me-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://y8shas.me)
+[![Email](https://img.shields.io/badge/Email-y8shas%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:y8shas@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-y8shas-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/y8shas)
+
 </div>
 
-Python Developer • Telegram Bot Builder • Automation Engineer
+## About
 
-I design and build automation tools, Telegram bots, and backend systems that solve real-world problems.
+I build practical software across the web and cloud—from polished portfolio experiences to browser tools and automation workflows.
 
-<div align="left">
-  <a href="https://github.com/y8shas" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-y8shas-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://github.com/y8shas" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Active%20Since%202020-181717?style=for-the-badge&logo=github" alt="GitHub active since 2020" />
-  </a>
-  <a href="mailto:y8shas@gmail.com">
-    <img src="https://img.shields.io/badge/Email-y8shas%40gmail.com-D14836?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-</div>
+- 🌐 Focused on modern web experiences and useful developer tools
+- ☁️ Interested in cloud cost visibility and AWS infrastructure
+- 🤖 Experienced with Python automation and Telegram integrations
+- 🔧 Comfortable shipping with JavaScript, TypeScript, Docker, and Linux
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,docker,linux,bash,git,mongodb,mysql,postgres,aws,azure,gcp" alt="Tech Stack" />
+## Featured Public Projects
+
+| Project | What it is |
+| --- | --- |
+| [**Portfolio**](https://github.com/y8shas/portfolio) | A personal portfolio website showcasing my work, skills, and contact details. |
+| [**AWS Credits Tracker**](https://github.com/y8shas/aws-credits-tracker) | A Chrome extension for tracking AWS credits and estimating EC2 costs while launching instances. |
+| [**Register**](https://github.com/y8shas/register) | A community project for creating and managing free `.is-a.dev` subdomains. |
+| [**Rename Bot**](https://github.com/y8shas/Rename-bot) | A Python Telegram bot for renaming files. |
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,linux,docker,git,aws&theme=dark" alt="Tech stack" />
 </p>
 
-## Featured Projects
+## Connect
 
-- [ChatGptBot](https://github.com/y8shas/ChatGptBot) — AI chatbot built with Python
-- [google-drive-telegram-bot](https://github.com/y8shas/google-drive-telegram-bot) — Google Drive management bot
-- [File-Sharing-Bot](https://github.com/y8shas/File-Sharing-Bot) — file sharing and access automation
-- [TG-FileStore](https://github.com/y8shas/TG-FileStore) — Telegram file storage bot
-- [xruncode](https://github.com/y8shas/xruncode) — command execution bot in Go
-- [StreamSearchRoBot](https://github.com/y8shas/StreamSearchRoBot) — search and media automation bot
-- [Musicder-Bot](https://github.com/y8shas/Musicder-Bot) — media and music bot project
-- [URLuploader-With-Hotstar](https://github.com/y8shas/URLuploader-With-Hotstar) — URL and media workflow automation
-- [Terminal-Bot](https://github.com/y8shas/Terminal-Bot) — shell execution through Telegram
-- [shell-bot](https://github.com/y8shas/shell-bot) — terminal automation workflow
+- 🌐 [y8shas.me](https://y8shas.me)
+- 📧 [y8shas@gmail.com](mailto:y8shas@gmail.com)
+- 💻 [github.com/y8shas](https://github.com/y8shas)
 
-## What I Focus On
-
-- Telegram bot development
-- AI and automation workflows
-- Cloud storage and file management integrations
-- Linux, Docker, and deployment automation
-- Backend systems and practical tool building
+---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&text=Code%20%7C%20Bots%20%7C%20Automation&fontSize=22&height=90" alt="Banner" />
+
+<i>Building small tools that solve real problems.</i>
+
 </div>
