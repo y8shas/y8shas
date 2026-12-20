@@ -26,7 +26,6 @@ I build practical software across the web and cloud—from polished portfolio ex
 | --- | --- |
 | [**Portfolio**](https://github.com/y8shas/portfolio) | A personal portfolio website showcasing my work, skills, and contact details. |
 | [**AWS Credits Tracker**](https://github.com/y8shas/aws-credits-tracker) | A Chrome extension for tracking AWS credits and estimating EC2 costs while launching instances. |
-| [**Register**](https://github.com/y8shas/register) | A community project for creating and managing free `.is-a.dev` subdomains. |
 | [**Rename Bot**](https://github.com/y8shas/Rename-bot) | A Python Telegram bot for renaming files. |
 
 ## Tech Stack
