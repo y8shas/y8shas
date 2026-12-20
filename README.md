@@ -21,40 +21,6 @@ currently_building:
 approach: "keep it practical, readable, and maintainable"
 ```
 
-## `> ls ./featured-projects`
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### Portfolio
-
-A personal portfolio website showcasing my work, skills, and contact details.
-
-[View project →](https://github.com/y8shas/portfolio)
-
-</td>
-<td width="33%" align="center">
-
-### AWS Credits Tracker
-
-A Chrome extension for tracking AWS credits and estimating EC2 costs while launching instances.
-
-[View project →](https://github.com/y8shas/aws-credits-tracker)
-
-</td>
-<td width="33%" align="center">
-
-### Rename Bot
-
-A Python Telegram bot for renaming files.
-
-[View project →](https://github.com/y8shas/Rename-bot)
-
-</td>
-</tr>
-</table>
-
 ## `> cat ./tech-stack.txt`
 
 <div align="center">
