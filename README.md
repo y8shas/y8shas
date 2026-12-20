@@ -1,6 +1,6 @@
 <div align="center">
 
-# Myself Yashas
+# Yashas V Giri
 
 Developer & automation builder · building bots, backend tools, and useful web things.
 
