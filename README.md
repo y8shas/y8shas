@@ -1,11 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/yash-logo.svg">
-  <img src="./assets/yash-logo.svg" alt="YASH // Build, Break, Learn" width="520">
-</picture>
+# Yash
 
-**Developer & automation builder** · building bots, backend tools, and useful web things.
+Developer & automation builder · building bots, backend tools, and useful web things.
 
 [Website](https://y8shas.me) · [GitHub](https://github.com/y8shas) · [Email](mailto:y8shas@gmail.com)
 
@@ -62,9 +59,7 @@ A Python Telegram bot for renaming files.
 
 <div align="center">
 
-<picture>
-  <img src="https://skillicons.dev/icons?i=python,go,docker,aws,linux,git,bash,github,mongodb,postgres&theme=light" alt="Python, Go, Docker, AWS, Linux, Git, Bash, GitHub, MongoDB, and PostgreSQL">
-</picture>
+![Tech stack](https://skillicons.dev/icons?i=python,docker,aws,linux,git,bash,github,mongodb&theme=light)
 
 </div>
 
