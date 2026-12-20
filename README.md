@@ -88,6 +88,5 @@ A Python Telegram bot for renaming files.
 
 <div align="center">
 
-**`$ echo "Building small tools that solve real problems."`**
 
 </div>
