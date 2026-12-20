@@ -4,7 +4,7 @@
 
 Developer & automation builder · building bots, backend tools, and useful web things.
 
-[Website](https://y8shas.me) · [GitHub](https://github.com/y8shas) · [Email](mailto:y8shas@gmail.com)
+[Website](https://y8shas.me) · [Telegram](https://telegram.dog/y8shas) · [Email](mailto:y8shas@gmail.com)
 
 </div>
 
