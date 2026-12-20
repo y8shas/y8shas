@@ -1,6 +1,6 @@
 <div align="center">
 
-# Yash
+# Myself Yashas
 
 Developer & automation builder · building bots, backend tools, and useful web things.
 
